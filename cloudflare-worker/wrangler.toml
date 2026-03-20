@@ -1,0 +1,19 @@
+name = "kyron-proxy"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://surdi.in"
+
+# KV namespace for returning-caller memory (phone → context)
+# Create with: wrangler kv namespace create PATIENT_CONTEXT
+# Then paste the returned id and preview_id below.
+[[kv_namespaces]]
+binding = "PATIENT_CONTEXT"
+id = "5803a8c99bf241808b8f0d01092a0942"
+preview_id = "10c4c0f849284c36a67232f12579183d"
+
+# Secrets (set via `wrangler secret put`):
+# ANTHROPIC_API_KEY
+# VAPI_API_KEY
+# VAPI_ASSISTANT_ID   (optional — omit to use inline config)

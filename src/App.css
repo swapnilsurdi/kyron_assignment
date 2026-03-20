@@ -1,0 +1,9 @@
+/* App Wrapper */
+.app-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--bg-primary, #FFFFFF);
+  color: var(--text-primary, #1E293B);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
